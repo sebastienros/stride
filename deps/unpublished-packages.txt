@@ -1,0 +1,1 @@
+https://github.com/stride3d/stride/actions/runs/50227852239 # SPIRVTools 2026.5.1
